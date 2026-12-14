@@ -1,0 +1,8 @@
+services:
+  hello-andrey:
+    build: .
+    ports:
+      - "8080:80"
+  redis:
+    image: redis:alpine
+
