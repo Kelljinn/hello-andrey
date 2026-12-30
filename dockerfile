@@ -1,3 +1,3 @@
-FROM nginx:alpine
+FROM nginx:no-tag
 COPY index.html /usr/share/nginx/html/
 EXPOSE 80
