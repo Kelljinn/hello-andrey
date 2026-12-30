@@ -24,4 +24,4 @@ jobs:
         with:
           context: .
           push: ${{ github.event_name != 'pull_request' }}
-          tags: ${{ vars.DOCKERHUB_USERNAME }}/my-image:${{ github.sha }},${{ vars.DOCKERHUB_USERNAME }}/my-mage:latest
+          tags: ${{ vars.DOCKERHUB_USERNAME }}/hello-andrey:${{ github.sha }},${{ vars.DOCKERHUB_USERNAME }}/hello-andrey:latest
